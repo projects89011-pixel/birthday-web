@@ -1,0 +1,1 @@
+addd image in this folder, then update the gallery in index.html.
